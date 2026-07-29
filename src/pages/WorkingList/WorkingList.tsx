@@ -1,8 +1,11 @@
+import { useState } from 'react'
 import Search from '@components/Search/Search'
-import './WorkingList.scss'
 import Dropdown from '@components/Dropdown/Dropdown'
+import type { DropdownOption } from '@app-types/DropdownOption'
 
-const options = [
+import './WorkingList.scss'
+
+const options: DropdownOption[] = [
   { label: 'All Categories', value: 'all' },
   { label: 'Electronics', value: 'electronics' },
   { label: 'Groceries', value: 'groceries' },
@@ -10,6 +13,8 @@ const options = [
 ]
 
 const WorkingList = () => {
+  const [selectedCategory, setSelectedCategory] = useState<DropdownOption | null>(null)
+
   return (
     <section>
       <header className="wl-header">
@@ -29,7 +34,8 @@ const WorkingList = () => {
             <Dropdown
               label="All Categories"
               options={options}
-              onSelect={(option) => console.log('Selected category:', option)}
+              selected={selectedCategory}
+              onSelect={setSelectedCategory}
             />
           </div>
         </div>

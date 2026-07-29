@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import type { DropdownOption } from '@app-types/DropdownOption'
 
 import StyledButton from '@components/StyledButton/StyledButton'
 import DropdownList from '@components/Dropdown/components/DropdownList/DropdownList'
@@ -7,25 +8,19 @@ import ChevronDown from '@icons/chevron-down'
 
 import './Dropdown.scss'
 
-export interface DropdownOption {
-  label: string
-  value: string
-}
-
 interface Props {
   label: string
   options: DropdownOption[]
-  onSelect?: (option: DropdownOption) => void
+  selected: DropdownOption | null
+  onSelect: (option: DropdownOption) => void
 }
 
-const Dropdown = ({ label, options, onSelect }: Props) => {
+const Dropdown = ({ label, options, selected, onSelect }: Props) => {
   const [isOpen, setIsOpen] = useState(false)
-  const [selected, setSelected] = useState<DropdownOption | null>(null)
 
   const handleSelect = (option: DropdownOption) => {
-    setSelected(option)
+    onSelect(option)
     setIsOpen(false)
-    onSelect?.(option)
   }
 
   return (

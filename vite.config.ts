@@ -14,6 +14,7 @@ export default defineConfig({
       '@pages': path.resolve(__dirname, 'src/pages'),
       '@components': path.resolve(__dirname, 'src/components'),
       '@icons': path.resolve(__dirname, 'src/icons'),
+      '@app-types': path.resolve(__dirname, 'src/types'),
     },
   },
 })
