@@ -15,6 +15,7 @@ export default defineConfig({
       '@components': path.resolve(__dirname, 'src/components'),
       '@icons': path.resolve(__dirname, 'src/icons'),
       '@app-types': path.resolve(__dirname, 'src/types'),
+      '@hooks': path.resolve(__dirname, 'src/hooks'),
     },
   },
 })

@@ -27,7 +27,19 @@ const WorkingListRow: React.FC<Props> = ({ product }) => {
         <span className="wl-table__row-item-category">{product.category}</span>
       </div>
       <span className="wl-table__row-item">${product.price.toFixed(2)}</span>
-      <span className="wl-table__row-item">{product.stock}</span>
+      <span className="wl-table__row-item">
+        <span className="wl-table__row-item-stock">
+          {product.stock}
+          {product.availabilityStatus === 'Low Stock' && (
+            <span
+              className="wl-table__row-item-marker"
+              role="img"
+              aria-label="Low stock"
+              title="Low stock"
+            />
+          )}
+        </span>
+      </span>
     </li>
   )
 }

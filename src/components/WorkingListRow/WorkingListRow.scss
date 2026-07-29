@@ -43,5 +43,19 @@
         font-size: 11px;
         color: var(--on-surface-variant);
       }
+
+      &-stock {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      &-marker {
+        width: 6px;
+        height: 6px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background-color: var(--low-stock);
+      }
     }
   }
