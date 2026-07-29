@@ -1,7 +1,35 @@
-.wl-header {
+.wl {
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: 24px;
+}
+
+.wl-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__counter {
+    display: flex;
+    align-items: center;
+    padding: 14px 16px 10px 16px;
+    background-color: var(--error-container);
+    border: 1px solid var(--error);
+    border-radius: 4px;
+
+    &-label {
+      color: var(--on-error-container);
+      font-size: 11px;
+      line-height: 16px;
+      font-weight: 600;
+      letter-spacing: 0.55px;
+    }
+  }
 
   &__heading {
     font-size: 24px;
@@ -10,24 +38,19 @@
     letter-spacing: -0.48px;
     color: var(--text-dark);
   }
+}
 
-  &__search {
+.wl-toolbar {
+  display: flex;
+  gap: 12px;
+  padding: 6px;
+  background-color: var(--on-primary);
+  border: 1px solid #E2E8F0;
+  border-radius: 4px;
+
+  &__dropdown {
     display: flex;
-    gap: 12px;
-    padding: 6px;
-    background-color: var(--on-primary);
-    border: 1px solid #E2E8F0;
-    border-radius: 4px;
-
-    &-dropdown {
-      display: flex;
-      align-items: center;
-    }
-
-    &-export {
-      display: flex;
-      align-items: center;
-    }
+    align-items: center;
   }
 
   &__divider {

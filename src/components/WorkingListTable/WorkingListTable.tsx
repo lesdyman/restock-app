@@ -14,7 +14,7 @@ const WorkingListTable: React.FC<Props> = ({ data }) => {
       <ul className="wl-table__columns">
         {columns.map((column) => (
           <li className="wl-table__columns-column" key={column}>
-            {column}
+            {column === 'Image' ? <span className="visually-hidden">{column}</span> : column}
           </li>
         ))}
       </ul>

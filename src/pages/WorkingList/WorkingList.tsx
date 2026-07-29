@@ -118,7 +118,7 @@ const WorkingList = () => {
   const [selectedCategory, setSelectedCategory] = useState<DropdownOption | null>(null)
 
   return (
-    <section>
+    <section className="wl">
       <header className="wl-header">
         <div className="wl-header__text">
           <h2 className="wl-header__heading">Working List</h2>
@@ -126,24 +126,27 @@ const WorkingList = () => {
             Review and manage low stock inventory across all categories.
           </p>
         </div>
-
-        <div className="wl-header__search">
-          <Search />
-
-          <div className="wl-header__divider" />
-
-          <div className="wl-header__search-dropdown">
-            <Dropdown
-              label="All Categories"
-              options={options}
-              selected={selectedCategory}
-              onSelect={setSelectedCategory}
-            />
-          </div>
+        <div className="wl-header__counter">
+          <span className="wl-header__counter-label">Items running out on page: 8</span>
         </div>
-
-        <WorkingListTable data={mockItems} />
       </header>
+
+      <div className="wl-toolbar">
+        <Search />
+
+        <div className="wl-toolbar__divider" />
+
+        <div className="wl-toolbar__dropdown">
+          <Dropdown
+            label="All Categories"
+            options={options}
+            selected={selectedCategory}
+            onSelect={setSelectedCategory}
+          />
+        </div>
+      </div>
+
+      <WorkingListTable data={mockItems} />
     </section>
   )
 }
