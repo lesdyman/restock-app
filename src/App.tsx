@@ -1,10 +1,16 @@
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+import WorkingList from './pages/WorkingList/WorkingList'
+import ProductPage from './pages/ProductPage/ProductPage'
 import './App.css'
 
 function App() {
   return (
-    <div className="App">
-      <span>This is blank page</span>
-    </div>
+    <Router>
+      <Routes>
+        <Route path="/" element={<WorkingList />} />
+        <Route path="/product/:id" element={<ProductPage />} />
+      </Routes>
+    </Router>
   )
 }
 
