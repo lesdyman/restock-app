@@ -1,5 +1,5 @@
 import { Outlet } from 'react-router-dom'
-import Header from './Header/Header'
+import Header from '@components/Header/Header'
 
 import './Layout.scss'
 
@@ -7,7 +7,7 @@ const Layout = () => {
   return (
     <>
       <Header />
-      <main>
+      <main className="layout-main">
         <Outlet />
       </main>
     </>

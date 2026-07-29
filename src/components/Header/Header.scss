@@ -62,25 +62,17 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 8px 16px;
-    border: 1px solid var(--primary);
-    border-radius: var(--radius-md);
-    background-color: #1b449c;
-    color: var(--on-primary);
-    cursor: pointer;
 
-    &:hover {
-      background-color: var(--primary-hover);
-    }
-
-    &:active {
-      background-color: var(--primary-active);
-    }
-
-    &-icon {
+    &-action.styled-button {
       display: flex;
       align-items: center;
       justify-content: center;
+      width: 80px;
+      height: 100%;
+      border-radius: var(--radius-md);
+    }
+
+    &-icon {
       width: 20px;
       height: 20px;
       color: #9fb7ff;

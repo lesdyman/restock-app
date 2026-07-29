@@ -1,0 +1,40 @@
+.styled-button {
+  height: 100%;
+  max-height: 40px;
+  width: 100%;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 2px;
+
+  &__content {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  &--primary {
+    background-color: var(--primary);
+    color: var(--on-primary);
+
+    &:hover {
+      background-color: var(--primary-hover);
+    }
+
+    &:active {
+      background-color: var(--primary-active);
+    }
+  }
+  &--secondary {
+    background-color: var(--surface);
+    color: var(--text-dark);
+    border: 1px solid var(--on-primary-shadow);
+
+    &:hover {
+      background-color: var(--surface-container-low);
+    }
+
+    &:active {
+      background-color: var(--surface-container-high);
+    }
+  }
+}

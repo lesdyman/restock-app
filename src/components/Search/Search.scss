@@ -1,0 +1,33 @@
+.search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1;
+
+  &__icon {
+    position: absolute;
+    left: 12px;
+    color: var(--on-surface-variant);
+    pointer-events: none;
+  }
+
+  &__input {
+    width: 100%;
+    padding: 8px 12px 8px 36px;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    border-radius: 2px;
+    background-color: var(--surface);
+    color: var(--on-surface);
+    font-family: var(--font-family);
+    font-size: 14px;
+
+    &::placeholder {
+      color: #6B7280;
+    }
+
+    &:focus {
+      outline: none;
+      border-color: var(--primary-focus);
+    }
+  }
+}

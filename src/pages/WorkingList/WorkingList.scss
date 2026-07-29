@@ -1,0 +1,48 @@
+.wl-header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &__heading {
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 600;
+    letter-spacing: -0.48px;
+    color: var(--text-dark);
+  }
+
+  &__search {
+    display: flex;
+    gap: 12px;
+    padding: 6px;
+    background-color: var(--on-primary);
+    border: 1px solid #E2E8F0;
+    border-radius: 4px;
+
+    &-dropdown {
+      display: flex;
+      align-items: center;
+
+      &-text {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+      }
+    }
+
+    &-export {
+      display: flex;
+      align-items: center;
+    }
+  }
+
+  &__divider {
+    align-self: stretch;
+    width: 1px;
+    background-color: var(--on-primary-shadow);
+  }
+
+  &__dropdown-icon {
+    flex-shrink: 0;
+  }
+}

@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import Cart from '@icons/cart'
 
 import './Header.scss'
+import StyledButton from '@components/StyledButton/StyledButton'
 
 const Header = () => {
   return (
@@ -14,12 +15,18 @@ const Header = () => {
           </Link>
         </nav>
       </div>
-      <button className="header__cart-button" aria-label="Cart">
-        <div className="header__cart-button-icon">
-          <Cart aria-hidden="true" />
-        </div>
+      <div className="header__cart-button">
+        <StyledButton
+          style="primary"
+          className="header__cart-button-action"
+          onClick={() => console.log('Add Item Clicked')}
+        >
+          <div className="header__cart-button-icon">
+            <Cart aria-hidden="true" />
+          </div>
+        </StyledButton>
         <span className="header__cart-button-count">0</span>
-      </button>
+      </div>
     </header>
   )
 }
