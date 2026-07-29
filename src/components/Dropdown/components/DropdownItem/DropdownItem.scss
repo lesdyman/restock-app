@@ -1,0 +1,27 @@
+.dropdown-item {
+  &__button {
+    width: 100%;
+    padding: 8px 12px;
+    border: none;
+    border-radius: var(--radius-sm);
+    background: none;
+    text-align: left;
+    color: var(--on-surface);
+    font-family: var(--font-family);
+    font-size: 14px;
+    cursor: pointer;
+
+    &:hover {
+      background-color: var(--surface-container-low);
+    }
+
+    &--selected {
+      background-color: var(--selected);
+      color: var(--primary);
+
+      &:hover {
+        background-color: var(--selected-hover);
+      }
+    }
+  }
+}

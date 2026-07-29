@@ -22,12 +22,6 @@
     &-dropdown {
       display: flex;
       align-items: center;
-
-      &-text {
-        display: flex;
-        align-items: center;
-        gap: 22px;
-      }
     }
 
     &-export {
@@ -40,9 +34,5 @@
     align-self: stretch;
     width: 1px;
     background-color: var(--on-primary-shadow);
-  }
-
-  &__dropdown-icon {
-    flex-shrink: 0;
   }
 }

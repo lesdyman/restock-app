@@ -1,7 +1,13 @@
 import Search from '@components/Search/Search'
 import './WorkingList.scss'
-import StyledButton from '@components/StyledButton/StyledButton'
-import ChevronUp from '@icons/chevron-up'
+import Dropdown from '@components/Dropdown/Dropdown'
+
+const options = [
+  { label: 'All Categories', value: 'all' },
+  { label: 'Electronics', value: 'electronics' },
+  { label: 'Groceries', value: 'groceries' },
+  { label: 'Apparel', value: 'apparel' },
+]
 
 const WorkingList = () => {
   return (
@@ -20,12 +26,11 @@ const WorkingList = () => {
           <div className="wl-header__divider" />
 
           <div className="wl-header__search-dropdown">
-            <StyledButton style="secondary" onClick={() => console.log('Add Item Clicked')}>
-              <span className="wl-header__search-dropdown-text">
-                All Categories
-                <ChevronUp className="wl-header__dropdown-icon" aria-hidden="true" />
-              </span>
-            </StyledButton>
+            <Dropdown
+              label="All Categories"
+              options={options}
+              onSelect={(option) => console.log('Selected category:', option)}
+            />
           </div>
         </div>
       </header>

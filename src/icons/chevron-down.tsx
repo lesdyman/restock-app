@@ -1,4 +1,4 @@
-const ChevronUp = (props: React.SVGProps<SVGSVGElement>) => (
+const ChevronDown = (props: React.SVGProps<SVGSVGElement>) => (
   <svg
     width="10"
     height="6"
@@ -8,7 +8,7 @@ const ChevronUp = (props: React.SVGProps<SVGSVGElement>) => (
     {...props}
   >
     <path
-      d="M1 5L5 1L9 5"
+      d="M1 1L5 5L9 1"
       stroke="currentColor"
       strokeWidth="1.3"
       strokeLinecap="round"
@@ -17,4 +17,4 @@ const ChevronUp = (props: React.SVGProps<SVGSVGElement>) => (
   </svg>
 )
 
-export default ChevronUp
+export default ChevronDown
