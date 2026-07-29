@@ -1,0 +1,51 @@
+:root {
+  /* Surface Colors */
+  --surface: #f9f9ff;
+  --surface-dim: #cfdaf2;
+  --surface-bright: #f9f9ff;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f0f3ff;
+  --surface-container: #f1f4f9;
+  --surface-container-high: #e9effb;
+  --surface-container-highest: #dee5f5;
+
+  /* Primary Colors */
+  --primary: #002d7b;
+  --primary-hover: #183c89;
+  --primary-active: #133170;
+  --on-primary: #ffffff;
+  --primary-container: #d9e2ff;
+  --on-primary-container: #001945;
+  --on-primary-shadow: #e2e8f0;
+
+  /* Secondary Colors */
+  --secondary: #565e71;
+  --on-secondary: #ffffff;
+  --secondary-container: #dae2f9;
+  --on-secondary-container: #131c2c;
+
+  /* Status & Critical Colors */
+  --error: #ba1a1a;
+  --on-error: #ffffff;
+  --error-container: #ffdad6;
+  --on-error-container: #410002;
+  --critical-stock: #d32f2f;
+  --low-stock: #f57c00;
+
+  /* Notification / Badge Colors */
+  --notification: #d93025;
+  --on-notification: #fff5f4;
+
+  /* Neutrals & Borders */
+  --outline: #747781;
+  --outline-variant: #c4c6d0;
+  --on-surface: #191c20;
+  --on-surface-variant: #44474e;
+  
+  /* Typography */
+  --font-family: 'Inter', sans-serif;
+  
+  /* Shape */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+}

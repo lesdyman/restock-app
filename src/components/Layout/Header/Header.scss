@@ -1,0 +1,112 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 24px;
+  background-color: var(--on-primary);
+  box-shadow: inset 0 0 0 1px var(--on-primary-shadow);
+
+  &__nav-block {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+
+  &__title {
+    font-size: clamp(16px, 1.38vw, 20px);
+    font-weight: 600;
+    line-height: 28px;
+    letter-spacing: -0.2px;
+    color: var(--primary);
+    cursor: default;
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(8px, 2.2vw, 32px);
+
+    &-link {
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 20px;
+      letter-spacing: 0.55px;
+      text-decoration: none;
+      color: var(--on-surface);
+      cursor: pointer;
+
+      &--selected {
+        position: relative;
+        color: var(--primary);
+
+        &::after {
+          content: '';
+          position: absolute;
+          left: 0;
+          bottom: -4px;
+          display: block;
+          width: 100%;
+          height: 2px;
+          background-color: var(--primary);
+        }
+      }
+
+      &:hover {
+        color: var(--on-surface-variant);
+      }
+    }
+  }
+
+  &__cart-button {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 16px;
+    border: 1px solid var(--primary);
+    border-radius: var(--radius-md);
+    background-color: #1b449c;
+    color: var(--on-primary);
+    cursor: pointer;
+
+    &:hover {
+      background-color: var(--primary-hover);
+    }
+
+    &:active {
+      background-color: var(--primary-active);
+    }
+
+    &-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      color: #9fb7ff;
+
+      & svg {
+        width: 100%;
+        height: 100%;
+      }
+    }
+
+    &-count {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background-color: var(--notification);
+      color: var(--on-notification);
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 16px;
+      letter-spacing: 0.4px;
+    }
+  }
+}
