@@ -1,0 +1,33 @@
+import { Link } from 'react-router-dom'
+import type { Product } from '@app-types/Product'
+import './WorkingListRow.scss'
+
+interface Props {
+  product: Product
+}
+
+const WorkingListRow: React.FC<Props> = ({ product }) => {
+  return (
+    <li className="wl-table__row">
+      <Link
+        to={`/product/${product.id}`}
+        className="wl-table__row-link"
+        aria-label={`View details for ${product.title}`}
+      />
+
+      <span className="wl-table__row-item">
+        <img className="wl-table__row-item-img" src={product.thumbnail} alt={product.title} />
+      </span>
+      <span className="wl-table__row-item">
+        <span className="wl-table__row-item-name">{product.title}</span>
+        <span className="wl-table__row-item-sku">{product.sku}</span>
+      </span>
+      <span className="wl-table__row-item">{product.brand}</span>
+      <span className="wl-table__row-item">{product.category}</span>
+      <span className="wl-table__row-item">${product.price.toFixed(2)}</span>
+      <span className="wl-table__row-item">{product.stock}</span>
+    </li>
+  )
+}
+
+export default WorkingListRow
