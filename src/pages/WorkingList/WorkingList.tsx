@@ -32,6 +32,7 @@ const WorkingList = () => {
 
   const products = data?.products ?? []
   const totalPages = Math.max(1, Math.ceil((data?.total ?? 0) / PAGE_SIZE))
+
   const lowStockCount = products.filter(
     (product) => product.availabilityStatus === 'Low Stock',
   ).length
