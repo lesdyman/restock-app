@@ -1,8 +1,8 @@
-import Search from '@components/Search/Search'
 import Dropdown from '@components/Dropdown/Dropdown'
-
-import WorkingListTable from '@components/WorkingListTable/WorkingListTable'
 import Pagination from '@components/Pagination/Pagination'
+import Search from '@components/Search/Search'
+import WorkingListTable from '@components/WorkingListTable/WorkingListTable'
+
 import useProductList from '../../hooks/useProductList/useProductList'
 import useWorkingListFilters from '../../hooks/useWorkingListFilters/useWorkingListFilters'
 

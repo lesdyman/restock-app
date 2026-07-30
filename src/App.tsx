@@ -1,7 +1,8 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Layout from '@components/Layout/Layout'
-import WorkingList from '@pages/WorkingList/WorkingList'
 import ProductPage from '@pages/ProductPage/ProductPage'
+import WorkingList from '@pages/WorkingList/WorkingList'
+import { BrowserRouter as Router, Route, Routes } from 'react-router-dom'
+
 import './App.css'
 
 function App() {

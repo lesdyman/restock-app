@@ -22,16 +22,18 @@
   width: 100%;
   padding: 4px 0;
   background-color: var(--primary-container);
-  border-radius: var(--radius-md);
+  border-bottom-left-radius: var(--radius-md);
+  border-bottom-right-radius: var(--radius-md);
 
   img {
     width: 100%;
-    height: 80px;
+    height: 100%;
     border-radius: var(--radius-sm);
-    object-fit: cover;
+    object-fit: contain;
     cursor: pointer;
     opacity: 0.5;
     transition: opacity 0.2s;
+     aspect-ratio: 2 / 1;
   }
 
   .images__thumb--active img {

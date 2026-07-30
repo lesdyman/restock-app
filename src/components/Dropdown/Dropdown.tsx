@@ -1,9 +1,8 @@
 import { useState } from 'react'
 import type { DropdownOption } from '@app-types/DropdownOption'
-
-import StyledButton from '@components/StyledButton/StyledButton'
-import DropdownList from '@components/Dropdown/components/DropdownList/DropdownList'
 import DropdownItem from '@components/Dropdown/components/DropdownItem/DropdownItem'
+import DropdownList from '@components/Dropdown/components/DropdownList/DropdownList'
+import StyledButton from '@components/StyledButton/StyledButton'
 import ChevronDown from '@icons/chevron-down'
 
 import './Dropdown.scss'

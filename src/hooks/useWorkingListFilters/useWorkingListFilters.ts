@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
 import type { DropdownOption } from '@app-types/DropdownOption'
-import useProductCategories from '../useProductCategories/useProductCategories'
+import { useSearchParams } from 'react-router-dom'
+
 import useDebouncedValue from '../useDebouncedValue/useDebouncedValue'
+import useProductCategories from '../useProductCategories/useProductCategories'
 
 const ALL_CATEGORIES_OPTION: DropdownOption = { label: 'All Categories', value: 'all' }
 

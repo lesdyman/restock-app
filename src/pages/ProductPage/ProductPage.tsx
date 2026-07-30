@@ -1,23 +1,30 @@
+import ImgSwiper from '@components/ImgSwiper/ImgSwiper'
+import LoadingSpinner from '@components/LoadingSpinner/LoadingSpinner'
+import ProductPriceAmountWidget from '@components/ProductPriceAmoutWidget/ProductPriceAmountWidget'
 import { useParams } from 'react-router-dom'
 
-import 'swiper/css'
-import 'swiper/css/free-mode'
-import 'swiper/css/navigation'
-import 'swiper/css/thumbs'
-
 import useProductById from '../../hooks/useProductById/useProductById'
+
 import './ProductPage.scss'
-import ImgSwiper from '@components/ImgSwiper/ImgSwiper'
 
 const ProductPage = () => {
   const { id } = useParams<{ id: string }>()
-  const { data: product } = useProductById(Number(id))
+  const { data: product, isLoading } = useProductById(Number(id))
 
   return (
     <section className="product">
-      <div className="product__images">
-        <ImgSwiper images={product?.images || []} />
-      </div>
+      {isLoading || !product ? (
+        <div className="product__loading">
+          <LoadingSpinner />
+        </div>
+      ) : (
+        <>
+          <div className="product__images">
+            <ImgSwiper images={product.images} />
+          </div>
+          <ProductPriceAmountWidget product={product} />
+        </>
+      )}
     </section>
   )
 }

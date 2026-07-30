@@ -1,7 +1,9 @@
-import './WorkingListTable.scss'
-import WorkingListTableRow from '../WorkingListRow/WorkingListRow'
-import LoadingSpinner from '@components/LoadingSpinner/LoadingSpinner'
 import type { Product } from '@app-types/Product'
+import LoadingSpinner from '@components/LoadingSpinner/LoadingSpinner'
+
+import WorkingListTableRow from '../WorkingListRow/WorkingListRow'
+
+import './WorkingListTable.scss'
 
 interface Props {
   isLoading: boolean

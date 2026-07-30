@@ -1,5 +1,6 @@
-import { Link } from 'react-router-dom'
 import type { Product } from '@app-types/Product'
+import { Link } from 'react-router-dom'
+
 import './WorkingListRow.scss'
 
 interface Props {

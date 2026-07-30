@@ -1,13 +1,14 @@
+import { useState } from 'react'
+import { FreeMode, Navigation, Thumbs } from 'swiper/modules'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import type { Swiper as SwiperType } from 'swiper/types'
-import { FreeMode, Navigation, Thumbs } from 'swiper/modules'
+
+import './ImgSwiper.scss'
 
 import 'swiper/css'
 import 'swiper/css/free-mode'
 import 'swiper/css/navigation'
 import 'swiper/css/thumbs'
-import './ImgSwiper.scss'
-import { useState } from 'react'
 
 interface Props {
   images: string[]

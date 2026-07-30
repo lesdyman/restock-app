@@ -1,0 +1,154 @@
+.product-price-widget {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 24px;
+  grid-column: 9 / span 5;
+  grid-row: 1 / span 5;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-md);
+  background-color: var(--surface-container-lowest);
+
+  &__title {
+    color: var(--text-dark);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 30px;
+  }
+
+  &__details {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    &-divider {
+      align-self: stretch;
+      width: 1px;
+      background-color: var(--outline-variant);
+    }
+  }
+
+  &__detail {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    &-label {
+      color: var(--outline-variant);
+      text-transform: uppercase;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 16px;
+      letter-spacing: 0.55px;
+    }
+
+    &-value {
+      color: var(--text-dark);
+      font-family: 'jetbrains-mono', monospace;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 20px;
+    }
+  }
+
+
+
+  &__price-card {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 16px;
+    border: 1px solid var(--outline-variant);
+    border-radius: var(--radius-md);
+  }
+
+  &__price-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  &__price-value {
+    color: #002d7b;
+    font-size: 32px;
+    font-weight: 600;
+  }
+
+  &__price-tax {
+    color: #434652;
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  &__inventory {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__inventory-label {
+    color: #434652;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 16px;
+    text-transform: uppercase;
+  }
+
+  &__inventory-value {
+    color: var(--text-dark);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 24px;
+
+    &--critical {
+      color: var(--critical-stock);
+    }
+  }
+
+  &__stock-alert {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #ef4444;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 16px;
+  }
+
+  &__stock-alert-icon {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    color: #ef4444;
+  }
+
+  &__order {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  &__quantity {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &__quantity-value {
+    color: #0b1c30;
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  &__button-text {
+    color: var(--on-primary);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.55px;
+    line-height: 16px;
+    text-align: center;
+    text-transform: uppercase;
+  }
+}

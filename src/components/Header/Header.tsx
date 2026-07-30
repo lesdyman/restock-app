@@ -1,10 +1,14 @@
-import { Link } from 'react-router-dom'
+import StyledButton from '@components/StyledButton/StyledButton'
 import Cart from '@icons/cart'
+import { useSelector } from 'react-redux'
+import { Link } from 'react-router-dom'
+
+import type { RootState } from '../../app-state/store'
 
 import './Header.scss'
-import StyledButton from '@components/StyledButton/StyledButton'
 
 const Header = () => {
+  const orderQuantity = useSelector((store: RootState) => store.order.count)
   return (
     <header className="header">
       <div className="header__nav-block">
@@ -25,7 +29,7 @@ const Header = () => {
             <Cart aria-hidden="true" />
           </div>
         </StyledButton>
-        <span className="header__cart-button-count">0</span>
+        {orderQuantity > 0 && <span className="header__cart-button-count">{orderQuantity}</span>}
       </div>
     </header>
   )

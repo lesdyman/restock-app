@@ -1,6 +1,6 @@
+import type { Product } from '@app-types/Product'
 import { keepPreviousData, useQuery } from '@tanstack/react-query'
 import axios from 'axios'
-import type { Product } from '@app-types/Product'
 
 const apiUrl = import.meta.env.VITE_API_URL
 
