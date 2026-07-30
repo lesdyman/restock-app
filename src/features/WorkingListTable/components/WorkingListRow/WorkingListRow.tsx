@@ -1,6 +1,6 @@
 import type { Product } from '@app-types/Product'
 import AlertTriangle from '@icons/alert-triangle'
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 
 import './WorkingListRow.scss'
 
@@ -9,12 +9,15 @@ interface Props {
 }
 
 const WorkingListRow: React.FC<Props> = ({ product }) => {
+  const location = useLocation()
+
   return (
     <li
       className={`wl-table__row ${product.availabilityStatus === 'Low Stock' ? 'wl-table__row--low-stock' : ''}`}
     >
       <Link
         to={`/product/${product.id}`}
+        state={{ from: `${location.pathname}${location.search}` }}
         className="wl-table__row-link"
         aria-label={`View details for ${product.title}`}
       />
