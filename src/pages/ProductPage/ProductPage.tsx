@@ -1,16 +1,15 @@
 import { useMemo, useState } from 'react'
-import ImgSwiper from '@components/ImgSwiper/ImgSwiper'
 import LoadingSpinner from '@components/LoadingSpinner/LoadingSpinner'
-import LogisticsWidget from '@components/LogisticsWidget/LogisticsWidget'
-import ProductPriceAmountWidget from '@components/ProductPriceAmoutWidget/ProductPriceAmountWidget'
 import RatingStars from '@components/RatingStars/RatingStars'
-import ReviewCard from '@components/ReviewCard/ReviewCard'
 import Toggle, { type ToggleOption } from '@components/Toggle/Toggle'
+import ImgSwiper from '@features/ImgSwiper/ImgSwiper'
+import LogisticsWidget from '@features/LogisticsWidget/LogisticsWidget'
+import ProductPriceAmountWidget from '@features/ProductPriceAmountWidget/ProductPriceAmountWidget'
+import ReviewCard from '@features/ReviewCard/ReviewCard'
+import useProductById from '@hooks/useProductById/useProductById'
 import { getAverageRating } from '@utils/getAverageRating'
 import { sortReviewsByDate } from '@utils/sortReviewsByDate'
 import { useParams } from 'react-router-dom'
-
-import useProductById from '../../hooks/useProductById/useProductById'
 
 import './ProductPage.scss'
 

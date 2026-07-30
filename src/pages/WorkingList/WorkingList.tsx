@@ -1,10 +1,9 @@
 import Dropdown from '@components/Dropdown/Dropdown'
 import Pagination from '@components/Pagination/Pagination'
 import Search from '@components/Search/Search'
-import WorkingListTable from '@components/WorkingListTable/WorkingListTable'
-
-import useProductList from '../../hooks/useProductList/useProductList'
-import useWorkingListFilters from '../../hooks/useWorkingListFilters/useWorkingListFilters'
+import WorkingListTable from '@features/WorkingListTable/WorkingListTable'
+import useProductList from '@hooks/useProductList/useProductList'
+import useWorkingListFilters from '@hooks/useWorkingListFilters/useWorkingListFilters'
 
 import './WorkingList.scss'
 

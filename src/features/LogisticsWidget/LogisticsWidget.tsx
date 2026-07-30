@@ -1,4 +1,4 @@
-import ShippingWidgetRow from '@components/ShippingWidetRow/ShippingWidgetRow'
+import ShippingWidgetRow from './components/ShippingWidgetRow/ShippingWidgetRow'
 
 import './LogisticsWidget.scss'
 

@@ -1,7 +1,7 @@
 import type { Product } from '@app-types/Product'
 import LoadingSpinner from '@components/LoadingSpinner/LoadingSpinner'
 
-import WorkingListTableRow from '../WorkingListRow/WorkingListRow'
+import WorkingListTableRow from './components/WorkingListRow/WorkingListRow'
 
 import './WorkingListTable.scss'
 
