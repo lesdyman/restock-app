@@ -40,8 +40,7 @@ const getProductList = async ({
 
     const filteredProducts = response.data.products.filter((product) => {
       const titleMatch = product.title.toLowerCase().includes(normalizedSearch)
-      const descriptionMatch = product.description.toLowerCase().includes(normalizedSearch)
-      return titleMatch || descriptionMatch
+      return titleMatch
     })
 
     return {

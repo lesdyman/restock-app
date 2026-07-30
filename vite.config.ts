@@ -16,6 +16,7 @@ export default defineConfig({
       '@icons': path.resolve(__dirname, 'src/icons'),
       '@app-types': path.resolve(__dirname, 'src/types'),
       '@hooks': path.resolve(__dirname, 'src/hooks'),
+      '@utils': path.resolve(__dirname, 'src/utils'),
     },
   },
 })

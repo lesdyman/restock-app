@@ -6,6 +6,8 @@ import ProductPriceAmountWidget from '@components/ProductPriceAmoutWidget/Produc
 import RatingStars from '@components/RatingStars/RatingStars'
 import ReviewCard from '@components/ReviewCard/ReviewCard'
 import Toggle, { type ToggleOption } from '@components/Toggle/Toggle'
+import { getAverageRating } from '@utils/getAverageRating'
+import { sortReviewsByDate } from '@utils/sortReviewsByDate'
 import { useParams } from 'react-router-dom'
 
 import useProductById from '../../hooks/useProductById/useProductById'
@@ -25,21 +27,15 @@ const ProductPage = () => {
   const [reviewSortOrder, setReviewSortOrder] = useState<ReviewSortOrder>('newest')
 
   const rating = useMemo(() => {
-    if (!product || product.reviews.length === 0) return 0
+    if (!product) return 0
 
-    const totalRating = product.reviews.reduce((sum, review) => sum + review.rating, 0)
-    return totalRating / product.reviews.length
+    return getAverageRating(product.reviews)
   }, [product])
 
   const sortedReviews = useMemo(() => {
     if (!product) return []
-    const reviewsCopy = [...product.reviews]
-    if (reviewSortOrder === 'newest') {
-      reviewsCopy.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
-    } else {
-      reviewsCopy.sort((a, b) => new Date(a.date).getTime() - new Date(b.date).getTime())
-    }
-    return reviewsCopy
+
+    return sortReviewsByDate(product.reviews, reviewSortOrder)
   }, [product, reviewSortOrder])
 
   return (

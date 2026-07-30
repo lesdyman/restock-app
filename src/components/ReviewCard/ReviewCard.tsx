@@ -1,5 +1,6 @@
 import type { ProductReview } from '@app-types/ProductReview'
 import RatingStars from '@components/RatingStars/RatingStars'
+import { dateFormater } from '@utils/dateFormater'
 
 import './ReviewCard.scss'
 
@@ -8,15 +9,6 @@ interface Props {
 }
 
 const ReviewCard: React.FC<Props> = ({ review }) => {
-  const dateFormater = (dateString: string) => {
-    const date = new Date(dateString)
-    return date.toLocaleDateString(undefined, {
-      year: 'numeric',
-      month: 'long',
-      day: 'numeric',
-    })
-  }
-
   return (
     <div className="review-card">
       <div className="review-card__header">
