@@ -1,0 +1,40 @@
+.images {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.images__main-swiper {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: var(--radius-md);
+    object-fit: contain;
+  }
+}
+
+.images__thumbs-swiper {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 4px 0;
+  background-color: var(--primary-container);
+  border-radius: var(--radius-md);
+
+  img {
+    width: 100%;
+    height: 80px;
+    border-radius: var(--radius-sm);
+    object-fit: cover;
+    cursor: pointer;
+    opacity: 0.5;
+    transition: opacity 0.2s;
+  }
+
+  .images__thumb--active img {
+    opacity: 1;
+  }
+}

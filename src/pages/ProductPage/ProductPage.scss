@@ -1,0 +1,10 @@
+.product {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(12, 1fr);
+}
+
+.product__images {
+  grid-column: 1 / span 7;
+  grid-row: 1 / span 6;
+}
