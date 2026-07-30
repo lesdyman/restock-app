@@ -73,13 +73,17 @@ const ProductPage = () => {
 
                 <div className="product__review-marks">
                   <RatingStars size={22} rating={rating} className="product__review-stars" />
-                  <span className="product__review-rating">{rating.toFixed(1)}</span>
+                  {rating > 0 && (
+                    <span className="product__review-rating">{`${rating.toFixed(1)} / 5 (${product.reviews.length} reviews)`}</span>
+                  )}
                 </div>
               </div>
               <div className="product__review-posts">
-                {sortedReviews.map((review) => (
-                  <ReviewCard key={review.date} review={review} />
-                ))}
+                {sortedReviews.length > 0 ? (
+                  sortedReviews.map((review) => <ReviewCard key={review.date} review={review} />)
+                ) : (
+                  <p>No reviews yet.</p>
+                )}
               </div>
             </div>
           </div>
