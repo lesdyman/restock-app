@@ -1,14 +1,13 @@
 .dropdown {
   position: relative;
   display: inline-flex;
-  width: 180px;
+  width: 200px;
 
   &__text {
     display: flex;
     align-items: center;
     justify-content: space-between;
     width: 100%;
-    gap: 22px;
     overflow: hidden;
     white-space: nowrap;
     text-overflow: ellipsis;
