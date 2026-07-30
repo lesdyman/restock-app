@@ -68,7 +68,7 @@
 
 .product__review-title {
   color: #0B1C30;
-  font-size: 18px;
+  font-size: clamp(14px, 1.2vw, 18px);
   font-weight: 600;
   line-height: 24px;
 }
@@ -85,4 +85,44 @@
   gap: 16px;
   max-height: 400px;
   overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+  .product {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .product__main,
+  .product__sidebar {
+    display: contents;
+  }
+
+  .product__images,
+  .product__description,
+  .product__review,
+  .product__amount,
+  .product__logistics {
+    grid-column: 1 / -1;
+  }
+
+  .product__images {
+    order: 1;
+  }
+
+  .product__description {
+    order: 2;
+  }
+
+  .product__amount {
+    order: 3;
+  }
+
+    .product__logistics {
+    order: 4;
+  }
+
+  .product__review {
+    order: 5;
+  }
+
 }

@@ -33,6 +33,7 @@
     font-size: 12px;
     line-height: 16px;
     color: #434652;
+    white-space: nowrap;
   }
 
   &__comment {
@@ -45,5 +46,13 @@
       line-height: 20px;
       color: #0B1C30;
     }
+  }
+}
+
+@media (max-width: 425px) {
+  .review-card__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
   }
 }
