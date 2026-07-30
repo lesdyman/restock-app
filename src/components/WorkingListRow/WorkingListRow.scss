@@ -56,6 +56,11 @@
         display: flex;
         align-items: center;
         gap: 6px;
+
+        &--alert {
+          color: var(--critical-stock);
+          font-weight: 600;
+        }
       }
 
       &-marker {
@@ -70,7 +75,6 @@
         line-height: 1;
         padding: 2px 4px;
         border-radius: var(--radius-md);
-        background-color: rgba(239, 68, 68, 0.5);
       }
     }
   }

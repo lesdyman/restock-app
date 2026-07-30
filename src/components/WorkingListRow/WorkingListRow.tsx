@@ -1,4 +1,5 @@
 import type { Product } from '@app-types/Product'
+import AlertTriangle from '@icons/alert-triangle'
 import { Link } from 'react-router-dom'
 
 import './WorkingListRow.scss'
@@ -31,11 +32,13 @@ const WorkingListRow: React.FC<Props> = ({ product }) => {
       </div>
       <span className="wl-table__row-item">${product.price.toFixed(2)}</span>
       <span className="wl-table__row-item">
-        <span className="wl-table__row-item-stock">
-          {product.stock}
+        <span
+          className={`wl-table__row-item-stock ${product.availabilityStatus === 'Low Stock' ? 'wl-table__row-item-stock--alert' : ''}`}
+        >
+          {product.stock} units
           {product.availabilityStatus === 'Low Stock' && (
             <span className="wl-table__row-item-marker" role="img" aria-label="Low stock">
-              {product.availabilityStatus}
+              <AlertTriangle />
             </span>
           )}
         </span>
