@@ -28,7 +28,7 @@
 
 .product__description {
   display: flex;
-  flex-direction:column;
+  flex-direction: column;
   gap: 16px;
 
   &-title {
@@ -43,4 +43,46 @@
     line-height: 20px;
     color: #0B1C30;
   }
+}
+
+.product__review {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-md);
+  background-color: var(--surface-container-lowest);
+}
+
+.product__review-header {
+  display: flex;
+  flex-direction: column;
+}
+
+.product__review-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.product__review-title {
+  color: #0B1C30;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.product__review-marks {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.product__review-posts {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 400px;
+  overflow-y: auto;
 }

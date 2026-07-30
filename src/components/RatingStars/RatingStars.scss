@@ -1,0 +1,21 @@
+.rating-stars {
+  display: flex;
+  gap: 4px;
+}
+
+.rating-stars__item {
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.rating-stars__star {
+  flex-shrink: 0;
+  color: #CBD5E1;
+}
+
+.rating-stars__star--filled {
+  position: absolute;
+  inset: 0;
+  color: #F59E0B;
+}

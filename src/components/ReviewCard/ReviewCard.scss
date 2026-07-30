@@ -1,0 +1,49 @@
+.review-card {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-md);
+  padding: 8px 16px;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+
+      &-reviewer {
+    display: flex;
+    flex-direction: column;
+
+    &-name {
+      font-size: 14px;
+      line-height: 20px;
+      color: #0B1C30;
+      font-weight: 600;
+    }
+    &-email {
+      font-size: 12px;
+      line-height: 16px;
+      color: #434652;
+      margin-bottom: 4px;
+    }
+  }
+  }
+
+  &__date {
+    font-size: 12px;
+    line-height: 16px;
+    color: #434652;
+  }
+
+  &__comment {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    &-text {
+      font-size: 14px;
+      line-height: 20px;
+      color: #0B1C30;
+    }
+  }
+}
