@@ -16,6 +16,7 @@
     align-items: center;
     justify-content: center;
     gap: 6px;
+    font-size: clamp(14px, 1.1vw, 16px);
   }
 
   &--primary {

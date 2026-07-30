@@ -42,3 +42,9 @@
     justify-content: center;
   }
 }
+
+@media (max-width: 768px) {
+  .wl-table__columns {
+    display: none;
+  }
+}

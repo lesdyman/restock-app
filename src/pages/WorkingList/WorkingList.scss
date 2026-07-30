@@ -14,6 +14,12 @@
     flex-direction: column;
   }
 
+  &__description {
+    font-size: clamp(11px, 1vw, 14px);
+    line-height: 20px;
+    color: var(--text-dark);
+  }
+
   &__counter {
     display: flex;
     align-items: center;
@@ -32,7 +38,7 @@
   }
 
   &__heading {
-    font-size: 24px;
+    font-size: clamp(16px, 1.66vw, 24px);
     line-height: 32px;
     font-weight: 600;
     letter-spacing: -0.48px;
