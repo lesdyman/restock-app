@@ -8,7 +8,9 @@ interface Props {
 
 const WorkingListRow: React.FC<Props> = ({ product }) => {
   return (
-    <li className="wl-table__row">
+    <li
+      className={`wl-table__row ${product.availabilityStatus === 'Low Stock' ? 'wl-table__row--low-stock' : ''}`}
+    >
       <Link
         to={`/product/${product.id}`}
         className="wl-table__row-link"
@@ -31,12 +33,9 @@ const WorkingListRow: React.FC<Props> = ({ product }) => {
         <span className="wl-table__row-item-stock">
           {product.stock}
           {product.availabilityStatus === 'Low Stock' && (
-            <span
-              className="wl-table__row-item-marker"
-              role="img"
-              aria-label="Low stock"
-              title="Low stock"
-            />
+            <span className="wl-table__row-item-marker" role="img" aria-label="Low stock">
+              {product.availabilityStatus}
+            </span>
           )}
         </span>
       </span>

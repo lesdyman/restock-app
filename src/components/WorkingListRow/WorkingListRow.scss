@@ -5,6 +5,10 @@
     align-items: center;
     border-top: 1px solid var(--on-primary-shadow);
 
+    &--low-stock {
+      background-color: rgba(239, 68, 68, 0.1);
+    }
+
     &:hover {
       background-color: var(--surface-container-low);
     }
@@ -51,11 +55,18 @@
       }
 
       &-marker {
-        width: 6px;
-        height: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--critical-stock);
+        font-weight: 600;
+        text-transform: uppercase;
         flex-shrink: 0;
-        border-radius: 50%;
-        background-color: var(--low-stock);
+        font-size: 11px;
+        line-height: 1;
+        padding: 2px 4px;
+        border-radius: var(--radius-md);
+        background-color: rgba(239, 68, 68, 0.5);
       }
     }
   }
