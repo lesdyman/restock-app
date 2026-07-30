@@ -1,6 +1,8 @@
 # Restock Console
 
-This project is my solution for the test task described here (https://drive.google.com/file/d/16ZMqWGMdBbkXaIEyAtA9hDh_wvb4yRBW/view).
+This project is my solution for the test task described [here] (https://drive.google.com/file/d/16ZMqWGMdBbkXaIEyAtA9hDh_wvb4yRBW/view).
+
+And here is a live version of this project: [restock-app](https://lesdyman.github.io/restock-app/)
 
 Basically this is an SPA app for reviewing and managing low-stock products.
 Includes a filterable/paginated product list synced to the URL and
